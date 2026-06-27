@@ -139,8 +139,9 @@ func main() {
 
 // order is not guranteed cuase Go maps are unordered
 
-// All Map Operation :
+//+++++++++++++++++++++++++ All Map Operation +++++++++++++++++++++++:
 
+/*
 package main
 
 import "fmt"
@@ -157,4 +158,114 @@ func main() {
 	fmt.Println("Initial Map : ")
 	fmt.Println(ages)
 
+	// access values
+	fmt.Println("\nAge of Samir : ")
+	fmt.Println(ages["Samir"])
+
+	// update values
+	ages["Samir"] = 22
+
+	fmt.Println("\nAfter updates : ")
+	fmt.Println(ages)
+
+	// check key exists
+	age, exists := ages["Rahul"]
+
+	if exists {
+		fmt.Println("\n Rahul Found")
+		fmt.Println("Ages : ", age)
+	} else {
+		fmt.Println("Rahul Not Found")
+	}
+
+	// delete key
+	delete(ages, "Aman")
+	fmt.Println("\n After Delete : ")
+	fmt.Println(ages)
+
+	// length
+	fmt.Println("\n Length : ")
+	fmt.Println(len(ages))
+
+	// loop through map
+	fmt.Println("\n Looping Through Map : ")
+
+	for key, value := range ages {
+		fmt.Println(key, "->", value)
+	}
 }
+
+*/
+//+++++++++++++++++++ Map with int Key ++++++++++++++++++++
+
+/*
+package main
+import "fmt"
+
+func main(){
+	students := map[int] string {
+		101 : "Samir",
+		102 : "Rahul",
+		103 : "Aman",
+	}
+	fmt.Println(students)
+	fmt.Println(students[101])
+}
+
+
+//+++++++++++++++++++++ Nested Map ++++++++++++++++++++++
+
+users := map[string]map[string] string {
+	"Samir" : {
+		"City" : "Patna",
+		"Role" : "Backend Dev",
+	},
+
+	"Rahul" : {
+		"City" : "Delhi",
+		"Role" : "Fronted Developer",
+	},
+}
+
+fmt.Println(users["Samir"]["City"])    // output : Patna
+
+
+//++++++++++++++++++ Real Backend Examples ++++++++++++++++++++
+
+package main
+import "fmt"
+
+func main(){
+	//fake database
+	users := map[string] string {
+		"samir@gmail.com" : "12345",
+		"rahul@gmail.com" : "abcdef",
+		"aman@gmail.com" : "hello123",
+	}
+	var email string
+	var password string
+
+	fmt.Println("Enter Email : ")
+	fmt.Scan(&email)
+
+	fmt.Println("Enter Password : ")
+	fmt.Scan(&password)
+
+	// check if user exist
+	// if stored password exists in users - email
+	storedPassword, exists := users[email]
+
+	if !exists {
+		fmt.Println("User Not Found")
+		return
+	}
+
+	// check password
+	if storedPassword == password {
+		fmt.Println("Login Successful")
+	} else {
+		fmt.Println("Incorrect Password")
+	}
+}
+
+*/
